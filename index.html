@@ -1,0 +1,1476 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NusaUMKM — Landing Page UMKM Indonesia</title>
+    <meta
+      name="description"
+      content="NusaUMKM membantu UMKM Indonesia jualan online, kelola pesanan, dan tingkatkan omzet lewat katalog digital, pembayaran, dan laporan."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <meta property="og:title" content="NusaUMKM — Landing Page UMKM Indonesia" />
+    <meta
+      property="og:description"
+      content="Katalog digital, pembayaran, pengiriman, dan laporan penjualan untuk UMKM Indonesia."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070a12;
+        --bg-2: #0b1220;
+        --card: rgba(255, 255, 255, 0.06);
+        --card-2: rgba(255, 255, 255, 0.08);
+        --stroke: rgba(255, 255, 255, 0.1);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.72);
+        --muted-2: rgba(255, 255, 255, 0.6);
+        --brand: #22c55e;
+        --brand-2: #38bdf8;
+        --warning: #fbbf24;
+        --shadow: 0 12px 34px rgba(0, 0, 0, 0.5);
+        --radius: 16px;
+        --radius-2: 22px;
+        --max: 1100px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        color: var(--text);
+        background: radial-gradient(900px 520px at 10% 10%, rgba(56, 189, 248, 0.18), rgba(0, 0, 0, 0)),
+          radial-gradient(820px 520px at 85% 35%, rgba(34, 197, 94, 0.16), rgba(0, 0, 0, 0)),
+          linear-gradient(180deg, var(--bg), var(--bg-2));
+        min-height: 100vh;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(100%, var(--max));
+        margin-inline: auto;
+        padding-inline: 20px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 12px;
+        border: 1px solid var(--stroke);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 999px;
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 13px;
+        letter-spacing: 0.2px;
+      }
+
+      .pill b {
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        backdrop-filter: blur(14px);
+        background: rgba(7, 10, 18, 0.55);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 800;
+        letter-spacing: 0.2px;
+      }
+
+      .mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: radial-gradient(18px 18px at 30% 30%, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0)),
+          linear-gradient(135deg, rgba(34, 197, 94, 1), rgba(56, 189, 248, 1));
+        box-shadow: 0 12px 28px rgba(34, 197, 94, 0.22);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .nav-links a {
+        padding: 10px 10px;
+        border-radius: 10px;
+        transition: background 180ms ease, color 180ms ease;
+      }
+
+      .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn {
+        appearance: none;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.05);
+        color: rgba(255, 255, 255, 0.92);
+        padding: 11px 14px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        transition: transform 120ms ease, background 180ms ease, border-color 180ms ease;
+        user-select: none;
+      }
+
+      .btn:hover {
+        background: rgba(255, 255, 255, 0.07);
+      }
+
+      .btn:active {
+        transform: translateY(1px);
+      }
+
+      .btn-primary {
+        border-color: rgba(34, 197, 94, 0.35);
+        background: linear-gradient(135deg, rgba(34, 197, 94, 1), rgba(56, 189, 248, 1));
+        color: rgba(5, 8, 14, 0.92);
+        box-shadow: 0 14px 40px rgba(34, 197, 94, 0.18);
+      }
+
+      .btn-primary:hover {
+        background: linear-gradient(135deg, rgba(34, 197, 94, 0.95), rgba(56, 189, 248, 0.95));
+      }
+
+      .btn-ghost {
+        background: transparent;
+      }
+
+      .menu-btn {
+        display: none;
+      }
+
+      .hero {
+        padding: 56px 0 36px;
+      }
+
+      .grid-hero {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 26px;
+        align-items: center;
+      }
+
+      h1 {
+        margin: 14px 0 10px;
+        font-size: clamp(34px, 4.3vw, 56px);
+        line-height: 1.04;
+        letter-spacing: -0.6px;
+      }
+
+      .lead {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.7;
+        max-width: 60ch;
+      }
+
+      .hero-cta {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 18px 0 14px;
+      }
+
+      .trust {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-top: 18px;
+        color: var(--muted-2);
+        font-weight: 600;
+        font-size: 13px;
+      }
+
+      .trust .dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 99px;
+        background: rgba(255, 255, 255, 0.25);
+        margin-top: 7px;
+      }
+
+      .panel {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.04));
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: var(--radius-2);
+        padding: 18px;
+        box-shadow: var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .panel::before {
+        content: "";
+        position: absolute;
+        inset: -20%;
+        background: radial-gradient(520px 300px at 15% 20%, rgba(56, 189, 248, 0.18), transparent),
+          radial-gradient(420px 260px at 85% 60%, rgba(34, 197, 94, 0.16), transparent);
+        filter: blur(14px);
+        pointer-events: none;
+      }
+
+      .panel > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .mini-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+
+      .mini-title h3 {
+        margin: 0;
+        font-size: 14px;
+        letter-spacing: 0.2px;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.06);
+        padding: 8px 10px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.88);
+      }
+
+      .badge span {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      }
+
+      .stat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+
+      .stat {
+        background: rgba(0, 0, 0, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        padding: 12px;
+      }
+
+      .stat .num {
+        font-weight: 800;
+        font-size: 16px;
+        letter-spacing: -0.2px;
+      }
+
+      .stat .lbl {
+        margin-top: 6px;
+        color: var(--muted-2);
+        font-weight: 700;
+        font-size: 12px;
+      }
+
+      .mock {
+        margin-top: 12px;
+        border-radius: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(0, 0, 0, 0.24);
+        overflow: hidden;
+      }
+
+      .mock-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.04);
+      }
+
+      .mock-head .left {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: rgba(255, 255, 255, 0.82);
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      .dots {
+        display: flex;
+        gap: 6px;
+      }
+
+      .dots i {
+        width: 10px;
+        height: 10px;
+        border-radius: 99px;
+        display: block;
+        background: rgba(255, 255, 255, 0.16);
+      }
+
+      .mock-body {
+        padding: 12px 14px 14px;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .row:last-child {
+        border-bottom: none;
+      }
+
+      .row .name {
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 13px;
+      }
+
+      .row .meta {
+        margin-top: 5px;
+        color: var(--muted-2);
+        font-weight: 600;
+        font-size: 12px;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.04);
+        font-weight: 800;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.88);
+        white-space: nowrap;
+      }
+
+      .chip i {
+        width: 8px;
+        height: 8px;
+        border-radius: 99px;
+        display: inline-block;
+      }
+
+      .chip .ok {
+        background: var(--brand);
+      }
+
+      .chip .warn {
+        background: var(--warning);
+      }
+
+      .section {
+        padding: 38px 0;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 18px;
+        margin-bottom: 16px;
+      }
+
+      .section-head h2 {
+        margin: 0;
+        font-size: 26px;
+        letter-spacing: -0.3px;
+      }
+
+      .section-head p {
+        margin: 0;
+        color: var(--muted);
+        max-width: 62ch;
+        line-height: 1.7;
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+
+      .card {
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        padding: 16px;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+        transition: transform 160ms ease, background 180ms ease, border-color 180ms ease;
+      }
+
+      .card:hover {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.06);
+        border-color: rgba(255, 255, 255, 0.14);
+      }
+
+      .icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 14px;
+        display: grid;
+        place-items: center;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(0, 0, 0, 0.22);
+        margin-bottom: 10px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        letter-spacing: -0.1px;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.7;
+        font-weight: 600;
+        font-size: 13px;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .product {
+        display: flex;
+        gap: 14px;
+        align-items: stretch;
+      }
+
+      .thumb {
+        width: 110px;
+        min-width: 110px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: radial-gradient(18px 18px at 30% 30%, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0)),
+          linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(34, 197, 94, 0.22));
+      }
+
+      .product .info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .product .top {
+        display: grid;
+        gap: 6px;
+      }
+
+      .product .name {
+        font-weight: 800;
+        letter-spacing: -0.1px;
+      }
+
+      .product .desc {
+        color: var(--muted);
+        font-weight: 600;
+        line-height: 1.6;
+        font-size: 13px;
+      }
+
+      .product .bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .price {
+        font-weight: 900;
+        letter-spacing: -0.2px;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.04);
+        color: rgba(255, 255, 255, 0.86);
+        font-weight: 800;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+
+      .quote {
+        display: grid;
+        gap: 10px;
+      }
+
+      .quote .text {
+        color: rgba(255, 255, 255, 0.9);
+        font-weight: 650;
+        line-height: 1.7;
+      }
+
+      .quote .who {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        color: var(--muted);
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      .who .star {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        color: rgba(251, 191, 36, 0.9);
+        font-weight: 900;
+      }
+
+      .pricing {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+
+      .plan {
+        position: relative;
+      }
+
+      .plan .top {
+        display: grid;
+        gap: 8px;
+      }
+
+      .plan .name {
+        font-weight: 900;
+        font-size: 16px;
+        letter-spacing: -0.1px;
+      }
+
+      .plan .sub {
+        color: var(--muted);
+        font-weight: 650;
+        font-size: 13px;
+        line-height: 1.7;
+      }
+
+      .plan .amount {
+        margin-top: 10px;
+        display: flex;
+        align-items: flex-end;
+        gap: 6px;
+      }
+
+      .plan .amount .big {
+        font-weight: 1000;
+        font-size: 30px;
+        letter-spacing: -0.6px;
+      }
+
+      .plan .amount .per {
+        color: var(--muted-2);
+        font-weight: 750;
+        font-size: 13px;
+        padding-bottom: 5px;
+      }
+
+      .plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 14px 0 0;
+        display: grid;
+        gap: 10px;
+        color: rgba(255, 255, 255, 0.86);
+        font-weight: 650;
+        font-size: 13px;
+      }
+
+      .plan li {
+        display: grid;
+        grid-template-columns: 16px 1fr;
+        gap: 10px;
+        align-items: start;
+      }
+
+      .check {
+        width: 16px;
+        height: 16px;
+        border-radius: 5px;
+        background: rgba(34, 197, 94, 0.16);
+        border: 1px solid rgba(34, 197, 94, 0.28);
+        display: grid;
+        place-items: center;
+        color: rgba(34, 197, 94, 0.95);
+        font-weight: 1000;
+        line-height: 1;
+        font-size: 12px;
+        margin-top: 2px;
+      }
+
+      .popular {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        background: linear-gradient(135deg, rgba(34, 197, 94, 1), rgba(56, 189, 248, 1));
+        color: rgba(5, 8, 14, 0.92);
+        padding: 7px 10px;
+        border-radius: 999px;
+        font-weight: 900;
+        font-size: 12px;
+      }
+
+      details {
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        padding: 14px 14px;
+      }
+
+      details + details {
+        margin-top: 12px;
+      }
+
+      summary {
+        cursor: pointer;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 900;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      details p {
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-weight: 650;
+        line-height: 1.7;
+        font-size: 13px;
+      }
+
+      .cta {
+        margin-top: 12px;
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: radial-gradient(520px 260px at 20% 20%, rgba(56, 189, 248, 0.18), transparent),
+          radial-gradient(520px 260px at 80% 80%, rgba(34, 197, 94, 0.18), transparent),
+          rgba(255, 255, 255, 0.04);
+        padding: 18px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 16px;
+        align-items: center;
+      }
+
+      .cta h3 {
+        margin: 0 0 8px;
+        font-size: 18px;
+        letter-spacing: -0.2px;
+      }
+
+      .cta p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.7;
+        font-weight: 650;
+        font-size: 13px;
+      }
+
+      .cta .right {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+      }
+
+      .footer {
+        padding: 26px 0 30px;
+        color: var(--muted);
+        font-weight: 650;
+        font-size: 13px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(0, 0, 0, 0.18);
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 16px;
+        align-items: start;
+      }
+
+      .foot-links {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+
+      .foot-links a {
+        padding: 8px 10px;
+        border-radius: 10px;
+        transition: background 180ms ease, color 180ms ease;
+      }
+
+      .foot-links a:hover {
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: 18px;
+        transform: translateX(-50%);
+        z-index: 100;
+        background: rgba(8, 12, 22, 0.76);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 999px;
+        padding: 10px 12px;
+        display: none;
+        align-items: center;
+        gap: 10px;
+        color: rgba(255, 255, 255, 0.92);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(12px);
+        font-weight: 750;
+        font-size: 13px;
+      }
+
+      .toast span {
+        width: 10px;
+        height: 10px;
+        border-radius: 99px;
+        background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border-width: 0;
+      }
+
+      @media (max-width: 920px) {
+        .grid-hero {
+          grid-template-columns: 1fr;
+        }
+
+        .cta {
+          grid-template-columns: 1fr;
+        }
+
+        .cta .right {
+          justify-content: flex-start;
+        }
+
+        .pricing {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+
+        .grid-2 {
+          grid-template-columns: 1fr;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .menu-btn {
+          display: inline-flex;
+        }
+
+        .nav-menu {
+          display: none;
+          position: absolute;
+          top: 62px;
+          left: 20px;
+          right: 20px;
+          border-radius: 16px;
+          border: 1px solid rgba(255, 255, 255, 0.12);
+          background: rgba(8, 12, 22, 0.92);
+          backdrop-filter: blur(14px);
+          padding: 10px;
+          box-shadow: var(--shadow);
+        }
+
+        .nav-menu a {
+          display: block;
+          padding: 12px 12px;
+          border-radius: 12px;
+          color: rgba(255, 255, 255, 0.88);
+          font-weight: 800;
+          font-size: 14px;
+        }
+
+        .nav-menu a:hover {
+          background: rgba(255, 255, 255, 0.06);
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .foot-links {
+          justify-content: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav" aria-label="Navigasi utama">
+      <div class="container nav-inner">
+        <a class="logo" href="#beranda" aria-label="NusaUMKM">
+          <span class="mark" aria-hidden="true"></span>
+          <span>NusaUMKM</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu">
+          <a href="#fitur">Fitur</a>
+          <a href="#produk">Paket</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#harga">Harga</a>
+          <a href="#faq">FAQ</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <div class="actions">
+          <button class="btn btn-ghost menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navMenu">
+            Menu
+          </button>
+          <a class="btn" href="#harga">Lihat Harga</a>
+          <a class="btn btn-primary" href="#kontak">Coba Gratis</a>
+        </div>
+      </div>
+      <div class="container" style="position: relative">
+        <nav class="nav-menu" id="navMenu" aria-label="Menu mobile">
+          <a href="#fitur">Fitur</a>
+          <a href="#produk">Paket</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#harga">Harga</a>
+          <a href="#faq">FAQ</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="beranda">
+      <section class="hero">
+        <div class="container grid-hero">
+          <div>
+            <div class="pill">
+              <b>Solusi UMKM</b>
+              <span>katalog, pembayaran, pengiriman</span>
+            </div>
+            <h1>Naikkan omzet UMKM Indonesia dengan toko online yang rapi dan cepat.</h1>
+            <p class="lead">
+              Buat katalog produk, terima pembayaran, kelola pesanan, dan pantau penjualan dari satu dashboard. Cocok untuk kuliner,
+              fashion, jasa, dan kerajinan.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#kontak">Mulai 7 Hari Gratis</a>
+              <a class="btn" href="#fitur">Lihat Fitur</a>
+              <button class="btn btn-ghost" type="button" id="copyLinkBtn">Salin Link Katalog</button>
+            </div>
+            <div class="trust" aria-label="Keunggulan utama">
+              <span>Tanpa ribet</span><span class="dot" aria-hidden="true"></span>
+              <span>Support WhatsApp</span><span class="dot" aria-hidden="true"></span>
+              <span>Siap dipakai hari ini</span>
+            </div>
+          </div>
+
+          <aside class="panel" aria-label="Preview dashboard">
+            <div class="mini-title">
+              <h3>Ringkasan Penjualan</h3>
+              <div class="badge"><span aria-hidden="true"></span>Realtime</div>
+            </div>
+            <div class="stat-grid" role="list">
+              <div class="stat" role="listitem">
+                <div class="num">1.284</div>
+                <div class="lbl">Pengunjung</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="num">214</div>
+                <div class="lbl">Pesanan</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="num">Rp 38,6jt</div>
+                <div class="lbl">Omzet</div>
+              </div>
+            </div>
+
+            <div class="mock" aria-label="Daftar pesanan">
+              <div class="mock-head">
+                <div class="left">
+                  <span style="width: 10px; height: 10px; border-radius: 99px; background: rgba(56, 189, 248, 0.85)"></span>
+                  <span>Pesanan Hari Ini</span>
+                </div>
+                <div class="dots" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="mock-body">
+                <div class="row">
+                  <div>
+                    <div class="name">Paket Snack Nusantara</div>
+                    <div class="meta">2 item • Kurir instan • Dibayar</div>
+                  </div>
+                  <div class="chip"><i class="ok"></i>Selesai</div>
+                </div>
+                <div class="row">
+                  <div>
+                    <div class="name">Batik Tulis Premium</div>
+                    <div class="meta">1 item • Reguler • Menunggu pickup</div>
+                  </div>
+                  <div class="chip"><i class="warn"></i>Proses</div>
+                </div>
+                <div class="row">
+                  <div>
+                    <div class="name">Jasa Desain Logo</div>
+                    <div class="meta">Brief masuk • DP 50% • Deadline 3 hari</div>
+                  </div>
+                  <div class="chip"><i class="warn"></i>Proses</div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="fitur">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Fitur yang dibuat untuk UMKM</h2>
+              <p>Mulai dari katalog hingga laporan. Semua dibuat sederhana agar bisa dipakai pemilik usaha tanpa tim IT.</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 7h10M7 12h10M7 17h6"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Katalog Digital</h3>
+              <p>Tampilkan produk dan varian dengan foto, stok, dan harga. Link siap dibagikan ke WhatsApp, IG, dan marketplace.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 12a8 8 0 1 0 16 0"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 12l2.2 2.2L16 8.4"
+                    stroke="rgba(34,197,94,0.95)"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Pembayaran & Invoice</h3>
+              <p>Buat invoice otomatis, pantau status pembayaran, dan kirim bukti transaksi tanpa bolak-balik chat.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3v18M3 12h18"
+                    stroke="rgba(56,189,248,0.95)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Order Masuk Otomatis</h3>
+              <p>Pesanan dari katalog masuk ke dashboard. Notifikasi jelas: diproses, dikirim, selesai.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 19V9m6 10V5m6 14v-8"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Laporan Penjualan</h3>
+              <p>Ringkas omzet, produk terlaris, dan sumber traffic. Bantu ambil keputusan tanpa tebakan.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 7h16M6 7l1 14h10l1-14"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M9 7V5a3 3 0 0 1 6 0v2"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Stok & Varian</h3>
+              <p>Atur stok per varian. Kurangi kesalahan saat ramai pesanan, terutama untuk ukuran/warna.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z"
+                    stroke="rgba(255,255,255,0.9)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Keamanan Dasar</h3>
+              <p>Link katalog punya struktur rapi, data terjaga, dan proses checkout dibuat minim error untuk pelanggan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="produk">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Paket untuk berbagai jenis usaha</h2>
+              <p>Mulai dari katalog sederhana sampai toko online lengkap dengan laporan. Kamu bisa upgrade kapan saja.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <article class="card product">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="info">
+                <div class="top">
+                  <div class="name">Katalog Kuliner</div>
+                  <div class="desc">Cocok untuk makanan/minuman. Menu rapi, varian pedas, topping, dan jadwal pre-order.</div>
+                </div>
+                <div class="bottom">
+                  <div class="price">Mulai Rp 0</div>
+                  <div class="tag">Gratis untuk coba</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card product">
+              <div class="thumb" aria-hidden="true" style="background: linear-gradient(135deg, rgba(251, 191, 36, 0.24), rgba(56, 189, 248, 0.18))"></div>
+              <div class="info">
+                <div class="top">
+                  <div class="name">Toko Fashion</div>
+                  <div class="desc">Ukuran/warna lengkap, stok per varian, dan rekomendasi produk terkait untuk naikkan AOV.</div>
+                </div>
+                <div class="bottom">
+                  <div class="price">Mulai Rp 99rb</div>
+                  <div class="tag">Paling populer</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card product">
+              <div class="thumb" aria-hidden="true" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.22), rgba(255, 255, 255, 0.06))"></div>
+              <div class="info">
+                <div class="top">
+                  <div class="name">Kerajinan & Souvenir</div>
+                  <div class="desc">Paket bundling, opsi custom, dan form permintaan khusus untuk order besar.</div>
+                </div>
+                <div class="bottom">
+                  <div class="price">Mulai Rp 149rb</div>
+                  <div class="tag">Untuk produksi</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card product">
+              <div class="thumb" aria-hidden="true" style="background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(255, 255, 255, 0.06))"></div>
+              <div class="info">
+                <div class="top">
+                  <div class="name">Jasa & Booking</div>
+                  <div class="desc">Jadwal, DP, catatan brief, dan reminder otomatis supaya pekerjaan tertib.</div>
+                </div>
+                <div class="bottom">
+                  <div class="price">Mulai Rp 129rb</div>
+                  <div class="tag">Untuk layanan</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimoni">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Dipakai UMKM dari berbagai daerah</h2>
+              <p>Contoh testimoni untuk landing page. Tinggal kamu ganti nama usaha dan ceritanya sesuai kebutuhan.</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <article class="card quote">
+              <div class="text">“Setelah pakai katalog digital, order dari WA lebih rapi. Pelanggan tinggal klik, langsung isi pesanan.”</div>
+              <div class="who">
+                <span>Warung Sari • Bandung</span>
+                <span class="star" aria-label="Rating 5 dari 5">
+                  <span aria-hidden="true">★</span>5.0
+                </span>
+              </div>
+            </article>
+
+            <article class="card quote">
+              <div class="text">“Invoice otomatis bikin hemat waktu. Admin tidak perlu ketik ulang total, ongkir, dan catatan.”</div>
+              <div class="who">
+                <span>Batik Laras • Solo</span>
+                <span class="star" aria-label="Rating 4,9 dari 5">
+                  <span aria-hidden="true">★</span>4.9
+                </span>
+              </div>
+            </article>
+
+            <article class="card quote">
+              <div class="text">“Dashboard penjualan bikin kami tahu produk terlaris tiap minggu. Jadi stoknya aman pas ramai.”</div>
+              <div class="who">
+                <span>Kopi Pagi • Makassar</span>
+                <span class="star" aria-label="Rating 4,8 dari 5">
+                  <span aria-hidden="true">★</span>4.8
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="harga">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Harga simpel, bisa mulai gratis</h2>
+              <p>Pilih paket sesuai kebutuhan. Cocok untuk pemula sampai usaha yang sudah punya admin.</p>
+            </div>
+          </div>
+
+          <div class="pricing" role="list">
+            <article class="card plan" role="listitem">
+              <div class="top">
+                <div class="name">Starter</div>
+                <div class="sub">Untuk coba katalog dan terima pesanan sederhana.</div>
+              </div>
+              <div class="amount">
+                <div class="big">Rp 0</div>
+                <div class="per">/bulan</div>
+              </div>
+              <ul>
+                <li><span class="check">✓</span><span>1 katalog (hingga 20 produk)</span></li>
+                <li><span class="check">✓</span><span>Link katalog & checkout</span></li>
+                <li><span class="check">✓</span><span>Notifikasi pesanan via email</span></li>
+                <li><span class="check">✓</span><span>Template invoice</span></li>
+              </ul>
+              <div style="margin-top: 14px">
+                <a class="btn" href="#kontak" style="width: 100%; display: inline-flex; justify-content: center">Mulai</a>
+              </div>
+            </article>
+
+            <article class="card plan" role="listitem" style="border-color: rgba(34,197,94,0.3); background: rgba(34,197,94,0.06)">
+              <div class="popular">Terlaris</div>
+              <div class="top">
+                <div class="name">Growth</div>
+                <div class="sub">Untuk UMKM yang ingin proses order rapi dan laporan penjualan.</div>
+              </div>
+              <div class="amount">
+                <div class="big">Rp 99rb</div>
+                <div class="per">/bulan</div>
+              </div>
+              <ul>
+                <li><span class="check">✓</span><span>Produk & varian tanpa batas</span></li>
+                <li><span class="check">✓</span><span>Status pesanan (proses/kirim/selesai)</span></li>
+                <li><span class="check">✓</span><span>Laporan omzet & produk terlaris</span></li>
+                <li><span class="check">✓</span><span>Support WhatsApp</span></li>
+              </ul>
+              <div style="margin-top: 14px">
+                <a class="btn btn-primary" href="#kontak" style="width: 100%; display: inline-flex; justify-content: center">Coba Gratis</a>
+              </div>
+            </article>
+
+            <article class="card plan" role="listitem">
+              <div class="top">
+                <div class="name">Scale</div>
+                <div class="sub">Untuk usaha yang butuh kontrol lebih dan banyak cabang.</div>
+              </div>
+              <div class="amount">
+                <div class="big">Rp 249rb</div>
+                <div class="per">/bulan</div>
+              </div>
+              <ul>
+                <li><span class="check">✓</span><span>Multi admin & role sederhana</span></li>
+                <li><span class="check">✓</span><span>Export laporan (CSV)</span></li>
+                <li><span class="check">✓</span><span>Catatan pelanggan & repeat order</span></li>
+                <li><span class="check">✓</span><span>Prioritas support</span></li>
+              </ul>
+              <div style="margin-top: 14px">
+                <a class="btn" href="#kontak" style="width: 100%; display: inline-flex; justify-content: center">Konsultasi</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Pertanyaan yang sering muncul</h2>
+              <p>Jawaban singkat untuk membantu calon pelanggan memahami produk kamu.</p>
+            </div>
+          </div>
+
+          <details>
+            <summary>Apakah bisa dipakai tanpa website?</summary>
+            <p>Bisa. Kamu dapat link katalog yang siap dibagikan ke WhatsApp, Instagram, TikTok, atau ditaruh di bio.</p>
+          </details>
+          <details>
+            <summary>Bagaimana cara terima pembayaran?</summary>
+            <p>Kamu bisa pakai transfer bank, QRIS, atau metode lain. Status pembayaran bisa ditandai agar proses order rapi.</p>
+          </details>
+          <details>
+            <summary>Apakah cocok untuk jasa/booking?</summary>
+            <p>Cocok. Kamu bisa buat produk tipe jasa, tambah form brief, dan atur proses DP sampai pelunasan.</p>
+          </details>
+          <details>
+            <summary>Kalau butuh bantuan set up?</summary>
+            <p>Ada panduan dan support WhatsApp. Biasanya katalog pertama bisa siap dalam 1 hari.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" id="kontak">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Siap mulai?</h2>
+              <p>Isi kontak untuk demo singkat. Kamu juga bisa langsung chat WhatsApp biar cepat.</p>
+            </div>
+          </div>
+
+          <div class="cta" role="region" aria-label="Call to action">
+            <div>
+              <h3>Demo 15 menit: rapikan proses jualanmu</h3>
+              <p>
+                Kami bantu susun katalog, alur checkout, dan SOP sederhana untuk pesanan. Cocok untuk UMKM yang ingin naik kelas.
+              </p>
+              <div class="trust" style="margin-top: 14px">
+                <span>Template siap pakai</span><span class="dot" aria-hidden="true"></span>
+                <span>Tanpa kontrak panjang</span><span class="dot" aria-hidden="true"></span>
+                <span>Bisa cancel kapan saja</span>
+              </div>
+            </div>
+            <div class="right">
+              <a class="btn btn-primary" id="waBtn" href="https://wa.me/6281234567890?text=Halo%20NusaUMKM%2C%20saya%20mau%20coba%20demo%20dan%20buat%20katalog." target="_blank" rel="noreferrer">
+                Chat WhatsApp
+              </a>
+              <a class="btn" href="mailto:halo@nusaumkm.id?subject=Demo%20NusaUMKM&body=Halo%2C%20saya%20mau%20demo%20NusaUMKM.%0A%0ANama%20Usaha%3A%0AKota%3A%0AJenis%20Produk%2FJasa%3A">
+                Kirim Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom: 10px">
+            <span class="mark" aria-hidden="true"></span>
+            <span>NusaUMKM</span>
+          </div>
+          <div>Landing page template untuk UMKM Indonesia. Ganti nama, harga, dan kontak sesuai bisnis kamu.</div>
+          <div style="margin-top: 10px">© <span id="year"></span> NusaUMKM. Semua hak dilindungi.</div>
+        </div>
+        <div class="foot-links" aria-label="Link cepat">
+          <a href="#beranda">Beranda</a>
+          <a href="#fitur">Fitur</a>
+          <a href="#harga">Harga</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"><span aria-hidden="true"></span><div id="toastText">Tersalin</div></div>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const navMenu = document.getElementById("navMenu");
+      const copyLinkBtn = document.getElementById("copyLinkBtn");
+      const toast = document.getElementById("toast");
+      const toastText = document.getElementById("toastText");
+
+      function showToast(message) {
+        toastText.textContent = message;
+        toast.style.display = "inline-flex";
+        window.clearTimeout(showToast._t);
+        showToast._t = window.setTimeout(() => {
+          toast.style.display = "none";
+        }, 2200);
+      }
+
+      function setMenuOpen(open) {
+        if (!menuBtn || !navMenu) return;
+        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        navMenu.style.display = open ? "block" : "none";
+      }
+
+      if (menuBtn && navMenu) {
+        menuBtn.addEventListener("click", () => {
+          const open = menuBtn.getAttribute("aria-expanded") !== "true";
+          setMenuOpen(open);
+        });
+
+        navMenu.addEventListener("click", (e) => {
+          const t = e.target;
+          if (t && t.tagName === "A") setMenuOpen(false);
+        });
+
+        window.addEventListener("resize", () => {
+          if (window.innerWidth > 760) setMenuOpen(false);
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") setMenuOpen(false);
+        });
+      }
+
+      if (copyLinkBtn) {
+        copyLinkBtn.addEventListener("click", async () => {
+          const url = `${location.origin}${location.pathname}#produk`;
+          try {
+            await navigator.clipboard.writeText(url);
+            showToast("Link katalog tersalin");
+          } catch {
+            showToast("Gagal menyalin, coba manual");
+          }
+        });
+      }
+
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
